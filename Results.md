@@ -55,7 +55,7 @@ But how many characters do we need to delete in order to split up two important 
 
 They are pretty alive in the books (most of them). But here is the interesting part. Here comes next ten characters:
 
-11. Joffrey Lannister (2487)
+\11. Joffrey Lannister (2487)
 12. Robb (2288)
 13. Renly Baratheon (2278)
 14. Catelyn Stark (2228)
