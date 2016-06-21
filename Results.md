@@ -30,3 +30,8 @@ With this algorithms it is possible to determine "strongly connected" characters
 `Tyrion Lannister, Jaime Lannister, Cersei Lannister, Varys, Tywin Lannister, Kevan Lannister, Grand Maester Pycelle, Littlefinger, Mace Tyrell`
 
 The maximum size of cliques is 9 btw. 
+
+# Kruskal’s algorithm
+This is very useful algorithm for simplifying the graph. It builds so called spanning tree of the graph, where every node is present, but minimum number of edges left so the graph remains connected and the sum of the edges' weights is maximal. Here is one of the examples of such spanning tree.
+
+![spanning tree](https://hsto.org/files/a67/fe0/ba3/a67fe0ba327d4a82b6f01a4e170a6928.png)
