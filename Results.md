@@ -35,3 +35,33 @@ The maximum size of cliques is 9 btw.
 This is very useful algorithm for simplifying the graph. It builds so called spanning tree of the graph, where every node is present, but minimum number of edges left so the graph remains connected and the sum of the edges' weights is maximal. Here is one of the examples of such spanning tree.
 
 ![spanning tree](https://hsto.org/files/a67/fe0/ba3/a67fe0ba327d4a82b6f01a4e170a6928.png)
+
+# Bridges & Articulation points
+We already discussed DFS algorithm. But here one more usage for it with little changes in the code. We will find bridges (an edge of a graph whose deletion increases its number of connected components) and articulation points (a node of a graph whose deletion increases its number of connected components). As you can imagine there should not exist characters or connections whose deletion leads to separate a huge amount of other characters. Otherwise the story would have been mainly pointed to that guy. And in the result file [bridges_and_articulations.txt](https://github.com/A33a/asoiaf/blob/master/bridges_and_articulations.txt) listed all such nodes and edges. All of them split off just few characters from the graph. So there is no way to divide  characters in two large parts by deletion of just one node or edge.
+
+# Dinic's algorithm
+But how many characters do we need to delete in order to split up two important characters? Let's say Jon Snow and Cersei Lannister or Tyrion and Arya? I use this algorithm to find it out. And as the result in [cut_min.txt](https://github.com/A33a/asoiaf/blob/master/cut_min.txt) I've got the minimum number of nodes to be deleted to split up every pair in top 100 characters, who has maximum degree (of course initially the pair should not have been connected). As a result of the calculations, I was also able to calculate the popularity of characters with respect to their occurrence in flows of the algorithm. What is a flow? I will not dive deep in the theory, it is enough to know that minimum cut is equal to maximum flow in the graph. Here top 10 of such popular characters:
+
+1. Tyrion Lannister (4109)
+1. Jaime Lannister (3067)
+1. Arya Stark (3021)
+1. Jon Snow (2883)
+1. Ned Stark (2847)
+1. Cersei Lannister (2745)
+1. Theon Greyjoy (2658)
+1. Brienne (2621)
+1. Sandor Clegane (2579)
+1. Sansa Stark (2573)
+
+They are pretty alive in the books (most of them). But here is the interesting part. Here comes next ten characters:
+
+11. Joffrey Lannister (2487)
+11. Robb (2288)
+11. Renly Baratheon (2278)
+11. Catelyn Stark (2228)
+11. Roose Bolton (2172)
+11. Yoren (2087)
+11. Sam (2060)
+11. Melisandre (1941)
+11. Bran Stark (1837)
+11. Varys (1810)
